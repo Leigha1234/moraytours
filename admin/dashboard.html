@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Dashboard | Moray Tours CMS</title>
+    <link rel="icon" href="../assets/icon-original.png">
+    <link rel="stylesheet" href="../assets/cms.css">
+</head>
+<body class="dashboard-page">
+
+<div id="loading-screen">Loading your workspace...</div>
+
+<div class="cms-layout" id="cms-layout" hidden>
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <img src="../assets/moray-tours-footer-white-gold.png"
+                 alt="Moray Tours">
+            <span>WEBSITE MANAGEMENT</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <small>WORKSPACE</small>
+            <a href="dashboard.html" class="active">Overview</a>
+            <a href="blogs.html">Blogs</a>
+            <a href="packages.html">Package deals</a>
+            <a href="gallery.html">Photo gallery</a>
+
+            <small>ACCOUNT</small>
+            <a href="settings.html">Settings</a>
+            <a href="../index.html" target="_blank"
+               rel="noopener">View website ↗</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button id="logout-button">Sign out</button>
+            <small>Powered by MOR.</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="cms-header">
+            <div>
+                <span class="eyebrow">YOUR WORKSPACE</span>
+                <h1>Welcome, <span id="admin-name">Andrew</span>.</h1>
+                <p>Manage your website, stories and latest adventures.</p>
+            </div>
+
+            <a href="../index.html" target="_blank"
+               rel="noopener" class="button secondary">
+                View website ↗
+            </a>
+        </header>
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <span>Published blogs</span>
+                <strong id="blog-count">—</strong>
+                <a href="blogs.html">Manage blogs →</a>
+            </article>
+
+            <article class="stat-card">
+                <span>Active package deals</span>
+                <strong id="package-count">—</strong>
+                <a href="packages.html">Manage packages →</a>
+            </article>
+
+            <article class="stat-card">
+                <span>Gallery photographs</span>
+                <strong id="gallery-count">—</strong>
+                <a href="gallery.html">Manage gallery →</a>
+            </article>
+
+        </section>
+
+        <section class="quick-section">
+            <span class="eyebrow">CONTENT MANAGEMENT</span>
+            <h2>What would you like to do?</h2>
+
+            <div class="action-grid">
+
+                <article class="action-card">
+                    <img src="../assets/highland-walking-trail.jpg"
+                         alt="Highland walking trail">
+                    <div class="action-content">
+                        <h3>Share a story.</h3>
+                        <p>Write a blog about your latest tours,
+                           local discoveries and Scottish adventures.</p>
+                        <a href="blogs.html?new=1"
+                           class="button primary">Create a blog</a>
+                    </div>
+                </article>
+
+                <article class="action-card">
+                    <img src="../assets/whisky-bar.jpg"
+                         alt="Scottish whisky bar">
+                    <div class="action-content">
+                        <h3>Create an experience.</h3>
+                        <p>Add seasonal offers, special packages
+                           and new tour experiences.</p>
+                        <a href="packages.html?new=1"
+                           class="button primary">Add a package</a>
+                    </div>
+                </article>
+
+                <article class="action-card">
+                    <img src="../assets/hilltop-view.jpg"
+                         alt="Scottish hilltop scenery">
+                    <div class="action-content">
+                        <h3>Capture the moment.</h3>
+                        <p>Upload new photographs directly
+                           to the Moray Tours gallery.</p>
+                        <a href="gallery.html?new=1"
+                           class="button primary">Upload photos</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <p id="dashboard-message" role="status"></p>
+
+        <footer class="cms-footer">
+            Moray Tours · Website management by MOR.
+        </footer>
+
+    </main>
+</div>
+
+<script type="module" src="../assets/js/cms-dashboard.js"></script>
+</body>
+</html>

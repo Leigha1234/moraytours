@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Blogs | Moray Tours CMS</title>
+    <link rel="icon" href="../assets/icon-original.png">
+    <link rel="stylesheet" href="../assets/cms.css">
+</head>
+<body data-page="blogs">
+    <div id="loading-screen">Loading your workspace...</div>
+
+    <div class="cms-layout" id="cms-layout" hidden>
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <img src="../assets/moray-tours-footer-white-gold.png"
+                     alt="Moray Tours">
+                <span>WEBSITE MANAGEMENT</span>
+            </div>
+            <nav class="sidebar-nav">
+                <small>WORKSPACE</small>
+                <a href="dashboard.html" >Overview</a><a href="blogs.html" class="active">Blogs</a><a href="packages.html" >Package deals</a><a href="gallery.html" >Photo gallery</a><a href="settings.html" >Settings</a>
+                <small>WEBSITE</small>
+                <a href="../index.html" target="_blank"
+                   rel="noopener">View website ↗</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <button id="logout-button">Sign out</button>
+                <small>Powered by MOR.</small>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="cms-header">
+                <div>
+                    <span class="eyebrow">WEBSITE MANAGEMENT</span>
+                    <h1>Blogs</h1>
+                    <p>Share your stories and Scottish adventures.</p>
+                </div>
+                <button id="new-button" class="button primary">Create a blog</button>
+            </header>
+
+            <div id="notice" role="status" hidden></div>
+            <section id="editor" class="editor-panel" hidden></section>
+            <section id="records"></section>
+
+            <footer class="cms-footer">
+                Moray Tours · Website management by MOR.
+            </footer>
+        </main>
+    </div>
+
+    <script type="module" src="../assets/js/cms-manager.js"></script>
+</body>
+</html>

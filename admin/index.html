@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <title>CMS Login | Moray Tours</title>
+    <link rel="icon" href="../assets/icon-original.png">
+    <link rel="stylesheet" href="../assets/cms.css">
+</head>
+<body class="login-page">
+
+    <div class="login-visual">
+        <div class="login-overlay">
+            <span class="eyebrow">MORAY TOURS</span>
+            <h1>Scotland,<br>Your Way.</h1>
+            <p>Your website. Your stories. Your adventures.</p>
+        </div>
+    </div>
+
+    <main class="login-panel">
+        <div class="login-content">
+            <img class="login-logo"
+                 src="../assets/moray-tours-logo.png"
+                 alt="Moray Tours">
+
+            <span class="eyebrow">WEBSITE MANAGEMENT</span>
+            <h2>Welcome back.</h2>
+            <p class="muted">Sign in to manage your website.</p>
+
+            <form id="login-form">
+                <label for="email">Email address</label>
+                <input type="email" id="email"
+                       autocomplete="email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                       autocomplete="current-password" required>
+
+                <button type="submit" id="login-button"
+                        class="button primary">
+                    Sign in
+                </button>
+
+                <p id="login-message" role="status"></p>
+            </form>
+
+            <a class="back-link" href="../index.html">
+                ← Back to Moray Tours
+            </a>
+
+            <div class="powered-by">
+                Website management by MOR.
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="../assets/js/cms-login.js"></script>
+</body>
+</html>
